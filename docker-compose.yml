@@ -303,7 +303,7 @@ services:
   # Blackbox Exporter - Endpoint Probing
   # ===========================================================================
   blackbox-exporter:
-    image: prom/blackbox-exporter:v0.29.1
+    image: prom/blackbox-exporter:v0.30.0
     # Apply the ENV-backed TLS setting before starting the official binary.
     entrypoint: ["/bin/sh", "/entrypoint.sh"]
     container_name: blackbox-exporter
